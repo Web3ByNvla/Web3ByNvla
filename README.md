@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00E5A8&center=true&vCenter=true&width=640&lines=Je+code+en+C+%C3%A0+42+Lyon;Mini-blockchain+%3A+P2P+%2B+Proof-of-Work;Ex-ing%C3%A9nieur+du+son%2C+rigueur+incluse;Je+cherche+une+alternance+blockchain+%2F+fintech" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00E5A8&center=true&vCenter=true&width=640&lines=Passionn%C3%A9+blockchain+et+fintech;%C3%89tudiant+42" alt="Typing SVG"/>
 </p>
 
 ## 🔗 Projets
