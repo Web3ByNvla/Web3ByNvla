@@ -7,15 +7,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00E5A8&center=true&vCenter=true&width=640&lines=Passionn%C3%A9+blockchain+et+fintech;%C3%89tudiant+42" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00E5A8&center=true&vCenter=true&width=640&lines=Passionate+about+blockchain+and+fintech;42+Student" alt="Typing SVG"/>
 </p>
 
-## 🔗 Projets
+## 🔗 Projects
 
-| Projet | Ce que ça montre |
+| Project | What it demonstrates |
 |---|---|
-| **[Password_managers](https://github.com/Web3ByNvla/Password-Manager)** | Chiffrement AES (OpenSSL), code modulaire, Makefile propre |
-| **[Serveur HTTP en C](https://github.com/Web3ByNvla/C_HTTP_SERVER)** | Sockets, protocole HTTP, gestion des erreurs |
+| **[Password_managers](https://github.com/Web3ByNvla/Password-Manager)** | AES encryption (OpenSSL), modular code, clean Makefile |
+| **[C HTTP Server](https://github.com/Web3ByNvla/C_HTTP_SERVER)** | Sockets, HTTP protocol, error handling |
 | **[ETH Address Checker](https://github.com/Web3ByNvla/ETH_contract_checker)** | API, Ethereum, Getter |
 | **[Trx Gas Fee attack](https://github.com/Web3ByNvla/TRX_GAZFEE)** | Attack Simulation, Tron Network, Blockchain |
 
@@ -28,9 +28,9 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-## 📡 Veille
+## 📡 Tech Watch
 
-Lightning Network · Layer 2 sur Bitcoin · VM de smart contracts · finance tokenisée - AI
+Lightning Network · Bitcoin Layer 2 · Smart Contract VMs · Tokenized Finance · AI
 
 ## 🐍 Contributions
 
@@ -41,5 +41,4 @@ Lightning Network · Layer 2 sur Bitcoin · VM de smart contracts · finance tok
 
 ## 📬 Contact
 
-[LinkedIn](REMPLACE_PAR_TON_LIEN) · [Email](mailto:REMPLACE_PAR_TON_EMAIL)
-# Web3ByNvla
+[LinkedIn](REPLACE_WITH_YOUR_LINK) · [Email](mailto:REPLACE_WITH_YOUR_EMAIL)
