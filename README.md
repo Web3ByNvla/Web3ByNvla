@@ -41,4 +41,4 @@ Lightning Network · Bitcoin Layer 2 · Smart Contract VMs · Tokenized Finance 
 
 ## 📬 Contact
 
-[LinkedIn](REPLACE_WITH_YOUR_LINK) · [Email](mailto:REPLACE_WITH_YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/guillaume-ronan-novella-31a482213/) · [Email](guillaume.ronan.pro@gmail.com)
